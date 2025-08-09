@@ -1,0 +1,8 @@
+{
+    "name": "Python: ingest.py",
+    "type": "python",
+    "request": "launch",
+    "program": "C:/Users/tusha/Downloads/repomind/ingest.py",
+    "args": ["https://github.com/mehraTushar/HungryHub.git"],
+    "console": "integratedTerminal"
+}
